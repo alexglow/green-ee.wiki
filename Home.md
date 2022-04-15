@@ -7,6 +7,7 @@ Made for OHS 2022. Not exhaustive. Suggestions welcome!
 #### Materials
 * Christina Cyr / Cyrcle Phone: [Can a smartphone be sustainably manufactured?](https://www.cyrclephone.com/blog/can-a-smartphone-be-sustainably-manufactured)
 * LOOMIA: [Sustainable materials for design](https://www.loomia.com/blog/sustainable-materials-for-design)
+* Agustín Arroyo: Fabrication (including 3D printing) with recycled plastic, etc.
 #### Power systems
 * Solar power
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
