@@ -51,7 +51,7 @@ Where can we help out with technology?
 * Agriculture: vertical farming, seaweed, hemp, edible insects, and other sustainable options for materials and food
 * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
-    * Humanitarian: Disaster relief, search and rescue, medical/PPE delivery, communication
+    * Humanitarian: Disaster relief, search and rescue, [medical/PPE delivery](https://flyzipline.com), communication
     * Renewable energy inspection, cleaning, and maintenance
     * Infrastructure inspection
     * Air duct inspection
@@ -65,6 +65,8 @@ Where can we help out with technology?
     * Predictive maintenance – use sensors to detect potential machine/infrastructure failures before they happen
     * [Climate Change AI](https://www.climatechange.ai)
     * [Predictive Analytics World Climate](https://predictiveanalyticsworldclimate.com): Conference on industry applications of machine learning in climate tech
+* Protection of wildlife and natural resources against poaching, logging, etc.
+    * [Smart Parks](https://www.smartparks.org) / [ElephantEdge](https://www.hackster.io/contests/ElephantEdge]
 
 ## Resources
 * [ClimateAction.tech](http://ClimateAction.tech) – Focusing on:
