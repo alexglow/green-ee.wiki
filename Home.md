@@ -39,14 +39,12 @@ Questions to answer:
 * [Re-used and compostable packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
 * [Buy stickers for re-used packaging](https://www.etsy.com/market/reused_box_sticker) – Etsy
     * [Or a stamp – even better!](https://www.etsy.com/listing/1021964236/packed-with-reused-materials-stamp-for)
+#### Afterparty: Extending your product's lifespan
+* 
 #### Logistics
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
 * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
 * Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
-
-### Afterparty: Extending the product's lifespan
-
-## Resources
 
 ## Invest in the Future: Project inspiration
 Where can we help out with technology?
@@ -54,4 +52,18 @@ Where can we help out with technology?
 * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
 * [Projection Rebellion](https://www.instagram.com/projectionrebellion): Using projectors as non-destructive "digital graffiti" to spread information and awareness
-* 
+* Political action:
+    * Helping people vote (voter education, organizing rides, streamlining the ID application process, ...)
+    * Raising awareness and pressuring lawmakers on important legislation
+    * Improving access to the political system
+* Machine learning applications:
+    * Predictive maintenance – use sensors to detect potential machine/infrastructure failures before they happen
+    * [Climate Change AI](https://www.climatechange.ai)
+    * [Predictive Analytics World Climate](https://predictiveanalyticsworldclimate.com): Conference on industry applications of machine learning in climate tech
+
+## Resources
+* [ClimateAction.tech](http://ClimateAction.tech) – Focusing on:
+    * Business culture & behavior change
+    * Green software engineering
+    * Sustainable product design (!!)
+    * Low-carbon infrastructure
