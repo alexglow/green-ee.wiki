@@ -47,11 +47,15 @@ Questions to answer:
 political action
 
 Looking for something to build?
-Help with seaweed, hemp, edible insects
+
 Drones for good
 Composting
 
 
 ## Resources
 
-## Future
+## Invest in the Future
+We have the hammer. What are the nails?
+* Seaweed and hemp as sustainable crops for production and food
+* Edible insects
+* Composting: see [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
