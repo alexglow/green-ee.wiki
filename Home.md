@@ -22,8 +22,6 @@ Questions to answer:
 #### Power systems
 * Solar power
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
-    * 
-
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
 #### Repairability
 * iFixit:
@@ -32,12 +30,12 @@ Questions to answer:
     * [Product design blog posts](https://www.ifixit.com/News/category/product-design)
 
 ### Business
-#### Selling models
+#### Selling
+* [Kitty Yeung: Made-to-order fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ)
+* [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
 #### Packaging + shipping
 #### Logistics
-    * [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
-    * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok)
-    * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
+* [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok)
+* [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
 
 ### Anti-obsolescence: Extending the product's lifespan
-
