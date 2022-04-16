@@ -66,7 +66,7 @@ Where can we help out with technology?
     * [Climate Change AI](https://www.climatechange.ai)
     * [Predictive Analytics World Climate](https://predictiveanalyticsworldclimate.com): Conference on industry applications of machine learning in climate tech
 * Protection of wildlife and natural resources against poaching, logging, etc.
-    * [Smart Parks](https://www.smartparks.org) / [ElephantEdge](https://www.hackster.io/contests/ElephantEdge]
+    * [Smart Parks](https://www.smartparks.org) / [ElephantEdge](https://www.hackster.io/contests/ElephantEdge)
 
 ## Resources
 * [ClimateAction.tech](http://ClimateAction.tech) – Focusing on:
