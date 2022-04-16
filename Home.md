@@ -11,9 +11,9 @@ Questions to answer:
 
 ### Design
 #### Materials
-* Christina Cyr / Cyrcle Phone: [Can a smartphone be sustainably manufactured?](https://www.cyrclephone.com/blog/can-a-smartphone-be-sustainably-manufactured)
-* LOOMIA: [Sustainable materials for design](https://www.loomia.com/blog/sustainable-materials-for-design)
-* Agustín Arroyo: Fabrication (including 3D printing) with recycled plastic, etc.
+* [Can a smartphone be sustainably manufactured?](https://www.cyrclephone.com/blog/can-a-smartphone-be-sustainably-manufactured) – Christina Cyr / Cyrcle Phone
+* [Sustainable materials for design](https://www.loomia.com/blog/sustainable-materials-for-design) – LOOMIA
+* [Fabrication (including 3D printing) with recycled plastic, cardboard, etc.](https://www.youtube.com/watch?v=SKfhnDZ3iBE&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=15) – Agustín Arroyo
 * [Precious Plastic](https://preciousplastic.com/): Guides, machines, and bazaar for recycled plastic
 * 3D printing filament:
     * [Article from All3DP comparing various recycled filaments](https://all3dp.com/2/recycled-3d-printer-filament-brands-compared/)
