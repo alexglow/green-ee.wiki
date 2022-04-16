@@ -30,12 +30,15 @@ Questions to answer:
     * [Laptop repairability scores](https://www.ifixit.com/laptop-repairability)
     * [How to design electronics for repair](https://www.ifixit.com/News/3950/what-tech-manufacturers-have-wrong-how-to-design-electronics-for-repair)
     * [Product design blog posts](https://www.ifixit.com/News/category/product-design)
-
 ### Business
 #### Selling
 * [Made-to-order as a sustainable model for fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=4) – Kitty Yeung
 * [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
+* Seconds: Selling less-than-perfect items at a discount (rather than tossing them)
 #### Packaging + shipping
+* Matt Johnson ([Bare Conductive](https://www.bareconductive.com/)) on packaging postponement / "just in time" product bundle assembly
+    * [Part 1](https://www.youtube.com/watch?v=yjLgxadVfFk&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=100): efficiency, usefulness, fewer SKUs
+    * [Part 2](https://www.youtube.com/watch?v=p9l4Hz8798s&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=99): labor, materials use, waste stream
 * [Re-used and compostable packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
 * [Buy stickers for re-used packaging](https://www.etsy.com/market/reused_box_sticker) – Etsy
     * [Or a stamp](https://www.etsy.com/listing/1021964236/packed-with-reused-materials-stamp-for) (even better!)
@@ -43,8 +46,11 @@ Questions to answer:
     * Paper: [HexcelPack](https://www.hexcelpack.com), [Geami](https://www.ranpak.com/solutions/wrapping), etc.
     * Biodegradable packing peanuts: [U-Haul](https://www.uhaul.com/MovingSupplies/Packing-Supplies/Biodegradable-Packing-Peanuts/?id=730), [Uline](https://www.uline.com/BL_2001/Biodegradable-Peanuts), etc.
 #### Afterparty: Extending your product's lifespan
-* 
+* Repairability
 #### Logistics
+* Travel
+    * Expense carbon offsets for your work travel!
+    * Choose the most carbon-efficient options for your route ([carbon calculator](https://calculator.carbonfootprint.com/calculator.aspx?tab=3), [BetterWay visualization](http://better-way.herokuapp.com))
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
 * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
 * Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
