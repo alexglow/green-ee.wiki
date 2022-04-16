@@ -17,7 +17,7 @@ Questions to answer:
 * [Precious Plastic](https://preciousplastic.com/): Guides, machines, and bazaar for recycled plastic
 * 3D printing filament:
     * [Article from All3DP comparing various recycled filaments](https://all3dp.com/2/recycled-3d-printer-filament-brands-compared/)
-    * [Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics)
+    * [U-HIPS filament from Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics) – 100% recycled from post-consumer plastic cups and lids
     * [taulman3D Enviro 100% Recycled PETG Filament](https://taulman3d.com/enviropetg.html)
 #### Power systems
 * Solar power
