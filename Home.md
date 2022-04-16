@@ -25,6 +25,7 @@ Questions to answer:
 * Solar power
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
+* Less-harmful battery types
 #### Repairability
 * iFixit:
     * [Laptop repairability scores](https://www.ifixit.com/laptop-repairability)
