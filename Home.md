@@ -31,7 +31,7 @@ Questions to answer:
 
 ### Business
 #### Selling
-* [Made-to-order fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ) – Kitty Yeung
+* [Made-to-order as a sustainable model for fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=4) – Kitty Yeung
 * [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
 #### Packaging + shipping
 * [Re-used and compostable packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
