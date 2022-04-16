@@ -16,11 +16,14 @@ Questions to answer:
 * Agustín Arroyo: Fabrication (including 3D printing) with recycled plastic, etc.
 * [Precious Plastic](https://preciousplastic.com/): Guides, machines, and bazaar for recycled plastic
 * 3D printing filament:
-[Article from All3DP comparing various recycled filaments](https://all3dp.com/2/recycled-3d-printer-filament-brands-compared/)
-[Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics)
-[taulman3D Enviro 100% Recycled PETG Filament](https://taulman3d.com/enviropetg.html)
+    * [Article from All3DP comparing various recycled filaments](https://all3dp.com/2/recycled-3d-printer-filament-brands-compared/)
+    * [Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics)
+    * [taulman3D Enviro 100% Recycled PETG Filament](https://taulman3d.com/enviropetg.html)
 #### Power systems
 * Solar power
+    * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
+    * 
+
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
 #### Repairability
 * iFixit:
@@ -31,6 +34,10 @@ Questions to answer:
 ### Business
 #### Selling models
 #### Packaging + shipping
+#### Logistics
+    * [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
+    * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok)
+    * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
 
 ### Anti-obsolescence: Extending the product's lifespan
 
