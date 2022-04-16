@@ -34,7 +34,8 @@ Questions to answer:
 * [Made-to-order fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ) – Kitty Yeung
 * [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
 #### Packaging + shipping
-* [Re-using packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
+* [Re-used and compostable packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
+* [Buy stickers for re-used packaging](https://www.etsy.com/market/reused_box_sticker) – Etsy
 #### Logistics
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok)
 * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
