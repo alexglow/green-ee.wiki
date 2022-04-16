@@ -3,7 +3,7 @@ Made for OHS 2022. Not exhaustive. Suggestions welcome!
 
 Questions to answer:
 * Why am I building a new thing?
-    * To solve a need: Is there an existing project that does what I want / care about, rather than manufacturing something new?
+    * To solve a need: Is there an existing project that does what I want / care about, rather than manufacturing something new? Is there a low-tech solution?
     * Learning / looking for inspiration: What can I build that will help fix things?
 - What sustainable materials, processes, power sources, and so forth can I use in my project?
 - If I'm running a hardware business, how do I run that sustainably – from the website to the packaging and shipping?
@@ -47,7 +47,7 @@ Questions to answer:
 * Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
 
 ## Invest in the Future: Project inspiration
-Where can we help out with technology?
+Where can we help out with technology? What already exists, or could be improved upon?
 * Agriculture: vertical farming, seaweed, hemp, edible insects, and other sustainable options for materials and food
 * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
@@ -67,6 +67,16 @@ Where can we help out with technology?
     * [Predictive Analytics World Climate](https://predictiveanalyticsworldclimate.com): Conference on industry applications of machine learning in climate tech
 * Protection of wildlife and natural resources against poaching, logging, etc.
     * [Smart Parks](https://www.smartparks.org) / [ElephantEdge](https://www.hackster.io/contests/ElephantEdge)
+* Environment monitoring and recording over time
+    * [Crowdsourced air quality](https://www2.purpleair.com/collections/air-quality-sensors)
+    * [Seismic activity](https://shop.raspberryshake.org)
+    * [Water quality](https://cleanwaterai.com)
+* Low-impact, low-cost medical devices (e.g., [Spectra / OpenEIT](https://openeit.github.io/docs/html/index.html) for imaging)
+
+## Platforms
+Existing resources for building sustainability-focused hardware
+* 
+* [Microsoft Project 15](https://microsoft.github.io/project15): Open Platform for Conservation and Ecological Sustainability Solutions
 
 ## Resources
 * [ClimateAction.tech](http://ClimateAction.tech) – Focusing on:
@@ -74,3 +84,5 @@ Where can we help out with technology?
     * Green software engineering
     * Sustainable product design (!!)
     * Low-carbon infrastructure
+* Project Drawdown
+* [UN Sustainable Development Goals](https://www.undp.org/sustainable-development-goals)
