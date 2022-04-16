@@ -37,7 +37,7 @@ Questions to answer:
 * [Re-used and compostable packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
 * [Buy stickers for re-used packaging](https://www.etsy.com/market/reused_box_sticker) – Etsy
 #### Logistics
-* [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok)
+* [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
 * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
 
 ### Anti-obsolescence: Extending the product's lifespan
