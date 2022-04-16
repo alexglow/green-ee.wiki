@@ -18,7 +18,7 @@ Questions to answer:
 * 3D printing filament:
     * [Article from All3DP comparing various recycled filaments](https://all3dp.com/2/recycled-3d-printer-filament-brands-compared/)
     * [U-HIPS filament from Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics) – 100% recycled from post-consumer plastic cups and lids
-    * [taulman3D Enviro 100% Recycled PETG Filament](https://taulman3d.com/enviropetg.html)
+    * [taulman3D Enviro 100% Recycled PETG Filament](https://taulman3d.com/enviropetg.html) – on recycled cardboard spools!
 #### Power systems
 * Solar power
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
@@ -39,5 +39,6 @@ Questions to answer:
 #### Logistics
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
 * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
+* Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products] or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
 
 ### Anti-obsolescence: Extending the product's lifespan
