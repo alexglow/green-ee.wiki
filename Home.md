@@ -36,9 +36,22 @@ Questions to answer:
 #### Packaging + shipping
 * [Re-used and compostable packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
 * [Buy stickers for re-used packaging](https://www.etsy.com/market/reused_box_sticker) – Etsy
+    * [Or a stamp – even better!](https://www.etsy.com/listing/1021964236/packed-with-reused-materials-stamp-for)
 #### Logistics
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
 * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
 * Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
 
-### Anti-obsolescence: Extending the product's lifespan
+### Afterparty: Extending the product's lifespan
+
+political action
+
+Looking for something to build?
+Help with seaweed, hemp, edible insects
+Drones for good
+Composting
+
+
+## Resources
+
+## Future
