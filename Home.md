@@ -47,7 +47,7 @@ Questions to answer:
 * Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
 
 ## Invest in the Future: Project inspiration
-Where can we help out with technology? What already exists, or could be improved upon?
+Where can we help out with technology? Some ideas to get the creativity flowing.
 * Agriculture: vertical farming, seaweed, hemp, edible insects, and other sustainable options for materials and food
 * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
@@ -56,6 +56,7 @@ Where can we help out with technology? What already exists, or could be improved
     * Infrastructure inspection
     * Air duct inspection
     * [Aerial methane leak detection](https://kairosaerospace.com/methane-detection)
+    * [Seed dispersal for wildfire recovery](https://droneseed.com)
 * [Projection Rebellion](https://www.instagram.com/projectionrebellion): Using projectors as non-destructive "digital graffiti" to spread information and awareness
 * Political action:
     * Helping people vote (voter education, organizing rides, streamlining the ID application process, ...)
@@ -73,10 +74,10 @@ Where can we help out with technology? What already exists, or could be improved
     * [Water quality](https://cleanwaterai.com)
 * Low-impact, low-cost medical devices (e.g., [Spectra / OpenEIT](https://openeit.github.io/docs/html/index.html) for imaging)
 
-## Platforms
-Existing resources for building sustainability-focused hardware
-* 
-* [Microsoft Project 15](https://microsoft.github.io/project15): Open Platform for Conservation and Ecological Sustainability Solutions
+## Hardware Platforms
+Existing resources for developing your own sustainability-focused hardware
+* [FieldKit](http://conservify.org/core-projects/fieldkit): Open source hardware AND software tools for field research / citizen science and sharing data
+* [Microsoft Project 15](https://microsoft.github.io/project15): Open platform for conservation and ecological sustainability solutions
 
 ## Resources
 * [ClimateAction.tech](http://ClimateAction.tech) – Focusing on:
@@ -86,3 +87,5 @@ Existing resources for building sustainability-focused hardware
     * Low-carbon infrastructure
 * Project Drawdown
 * [UN Sustainable Development Goals](https://www.undp.org/sustainable-development-goals)
+* [ROHS certification](https://www.rohsguide.com/rohs-faq.htm): Restriction of Hazardous Substances
+* UL whitepaper: [Verifying Environmental Sustainability in the Electronics Marketplace](https://www.ul.com/insights/verifying-environmental-sustainability-electronics-marketplace)
