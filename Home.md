@@ -14,6 +14,11 @@ Questions to answer:
 * Christina Cyr / Cyrcle Phone: [Can a smartphone be sustainably manufactured?](https://www.cyrclephone.com/blog/can-a-smartphone-be-sustainably-manufactured)
 * LOOMIA: [Sustainable materials for design](https://www.loomia.com/blog/sustainable-materials-for-design)
 * Agustín Arroyo: Fabrication (including 3D printing) with recycled plastic, etc.
+* [Precious Plastic](https://preciousplastic.com/): Guides, machines, and bazaar for recycled plastic
+* 3D printing filament:
+[Article from All3DP comparing various recycled filaments](https://all3dp.com/2/recycled-3d-printer-filament-brands-compared/)
+[Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics)
+[taulman3D Enviro 100% Recycled PETG Filament](https://taulman3d.com/enviropetg.html)
 #### Power systems
 * Solar power
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
