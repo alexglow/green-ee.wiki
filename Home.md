@@ -2,7 +2,9 @@ Welcome to the green-ee wiki! Resources for building electronics in a sustainabl
 Made for OHS 2022. Not exhaustive. Suggestions welcome!
 
 Questions to answer:
-- Why am I building a new thing? Is there an existing project that does what I want / care about?
+* Why am I building a new thing?
+    * To solve a need: Is there an existing project that does what I want / care about, rather than manufacturing something new?
+    * Learning / looking for inspiration: What can I build that will help fix things?
 - What sustainable materials, processes, power sources, and so forth can I use in my project?
 - If I'm running a hardware business, how do I run that sustainably – from the website to the packaging and shipping?
 - How can we employ Reduce, Reuse, Repair, Recycle ([and even Rot!](http://www.tri-citiesdisposal.com/the-five-rs)) to reduce waste and environmental damage?
@@ -46,16 +48,12 @@ Questions to answer:
 
 political action
 
-Looking for something to build?
-
-Drones for good
-Composting
-
 
 ## Resources
 
-## Invest in the Future
-We have the hammer. What are the nails?
+## Invest in the Future: Project inspiration
+Where can we help out with technology?
 * Seaweed and hemp as sustainable crops for production and food
 * Edible insects
 * Composting: see [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
+* Drones for good
