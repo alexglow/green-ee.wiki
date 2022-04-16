@@ -51,6 +51,11 @@ Where can we help out with technology?
 * Agriculture: vertical farming, seaweed, hemp, edible insects, and other sustainable options for materials and food
 * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
+    * Humanitarian: Disaster relief, search and rescue, medical/PPE delivery
+    * Renewable energy inspection, cleaning, and maintenance
+    * Infrastructure inspection
+    * Air duct inspection
+    * [Aerial methane leak detection](https://kairosaerospace.com/methane-detection)
 * [Projection Rebellion](https://www.instagram.com/projectionrebellion): Using projectors as non-destructive "digital graffiti" to spread information and awareness
 * Political action:
     * Helping people vote (voter education, organizing rides, streamlining the ID application process, ...)
