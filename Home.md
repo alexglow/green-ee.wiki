@@ -56,4 +56,4 @@ Where can we help out with technology?
 * Seaweed and hemp as sustainable crops for production and food
 * Edible insects
 * Composting: see [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
-* Drones for good
+* Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
