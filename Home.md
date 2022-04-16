@@ -50,8 +50,8 @@ Questions to answer:
 
 ## Invest in the Future: Project inspiration
 Where can we help out with technology?
-* Seaweed and hemp as sustainable crops for production and food
-* Edible insects
+* Agriculture: vertical farming, seaweed, hemp, edible insects, and other sustainable options for materials and food
 * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
 * [Projection Rebellion](https://www.instagram.com/projectionrebellion): Using projectors as non-destructive "digital graffiti" to spread information and awareness
+* 
