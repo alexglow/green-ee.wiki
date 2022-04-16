@@ -46,9 +46,6 @@ Questions to answer:
 
 ### Afterparty: Extending the product's lifespan
 
-political action
-
-
 ## Resources
 
 ## Invest in the Future: Project inspiration
@@ -57,3 +54,4 @@ Where can we help out with technology?
 * Edible insects
 * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
+* [Projection Rebellion](https://www.instagram.com/projectionrebellion): Using projectors as non-destructive "digital graffiti" to spread information and awareness
