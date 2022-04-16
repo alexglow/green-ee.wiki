@@ -31,9 +31,10 @@ Questions to answer:
 
 ### Business
 #### Selling
-* [Kitty Yeung: Made-to-order fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ)
+* [Made-to-order fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ) – Kitty Yeung
 * [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
 #### Packaging + shipping
+* [Re-using packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
 #### Logistics
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok)
 * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
