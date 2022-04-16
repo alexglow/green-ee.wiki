@@ -39,6 +39,6 @@ Questions to answer:
 #### Logistics
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
 * [Solar-powered website?](https://solar.lowtechmagazine.com) – This site runs on a solar-powered Raspberry Pi in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
-* Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products] or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
+* Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
 
 ### Anti-obsolescence: Extending the product's lifespan
