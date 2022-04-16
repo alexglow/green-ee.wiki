@@ -39,6 +39,9 @@ Questions to answer:
 * [Re-used and compostable packaging](https://www.instagram.com/reel/Caprx5VMMg9/?igshid=NDA1YzNhOGU=) – Becky Stern
 * [Buy stickers for re-used packaging](https://www.etsy.com/market/reused_box_sticker) – Etsy
     * [Or a stamp – even better!](https://www.etsy.com/listing/1021964236/packed-with-reused-materials-stamp-for)
+* Recycle/biodegradable packing material
+    * Paper: [HexcelPack](https://www.hexcelpack.com), [Geami](https://www.ranpak.com/solutions/wrapping), etc.
+    * Biodegradable packing peanuts: [U-Haul](https://www.uhaul.com/MovingSupplies/Packing-Supplies/Biodegradable-Packing-Peanuts/?id=730), [Uline](https://www.uline.com/BL_2001/Biodegradable-Peanuts), etc.
 #### Afterparty: Extending your product's lifespan
 * 
 #### Logistics
