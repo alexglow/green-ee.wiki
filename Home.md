@@ -6,7 +6,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 - [Why am I building a new thing?](https://github.com/alexglow/green-ee/wiki/Why-build%3F)
 - What sustainable materials, processes, power sources, and so forth can I use in my project?
 - If I have a hardware business, how can I run that sustainably – from the website to the packaging and shipping?
-- How can we employ Reduce, Reuse, Repair, Recycle ([and even Rot!](http://www.tri-citiesdisposal.com/the-five-rs)) to reduce waste and environmental damage?
+- How can we employ Reduce, Reuse, **Repair**, Recycle ([and even Rot!](http://www.tri-citiesdisposal.com/the-five-rs)) to reduce waste and environmental damage?
 - How can I use my skills and passion to help solve big problems (even in little chunks)?
 
 ## Building and shipping hardware
