@@ -6,6 +6,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 - What sustainable materials, processes, power sources, and so forth can I use in my project?
 - If I'm running a hardware business, how do I run that sustainably – from the website to the packaging and shipping?
 - How can we employ Reduce, Reuse, Repair, Recycle ([and even Rot!](http://www.tri-citiesdisposal.com/the-five-rs)) to reduce waste and environmental damage?
+- What impact can we actually have? [[Responsibility]]
 
 ## Building and shipping hardware
 
