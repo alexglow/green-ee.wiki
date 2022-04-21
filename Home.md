@@ -3,7 +3,7 @@ Made for OHS 2022. Not exhaustive. Suggestions welcome!
 
 Questions to answer:
 * Why am I building a new thing?
-    * To solve a need: Is there an existing project that does what I want / care about, rather than manufacturing something new? Is there a low-tech solution, or something I can repurpose? (["The greenest phone is the one already in your pocket."](https://www.ifixit.com/Right-to-Repair/Manufacturing))
+    * To solve a need: Is there an existing project that does what I want / care about, rather than manufacturing something new? Is there a low-tech solution (like rumble strips!), or something I can repurpose? (["The greenest phone is the one already in your pocket."](https://www.ifixit.com/Right-to-Repair/Manufacturing))
     * Learning / looking for inspiration: What can I build that will help fix things? ([See below!](https://github.com/alexglow/green-ee/wiki#invest-in-the-future-project-inspiration))
 - What sustainable materials, processes, power sources, and so forth can I use in my project?
 - If I'm running a hardware business, how do I run that sustainably – from the website to the packaging and shipping?
