@@ -121,6 +121,7 @@ Where can we help out with technology? Some ideas to get the creativity flowing.
 Existing resources for developing your own sustainability-focused hardware
 * [FieldKit](http://conservify.org/core-projects/fieldkit): Open source hardware AND software tools for field research / citizen science and sharing data
 * [Microsoft Project 15](https://microsoft.github.io/project15): Open platform for conservation and ecological sustainability solutions
+* [OpenCollar](https://www.smartparks.org/opencollar-io) (Smart Parks): "a conservation collaboration to design, support, and deploy open-source tracking collar hardware and software for environmental and wildlife monitoring projects" – also [ElephantEdge](https://www.hackster.io/contests/ElephantEdge)
 
 ## Resources
 * [ClimateAction.tech](http://ClimateAction.tech) – Focusing on:
