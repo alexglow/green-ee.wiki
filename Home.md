@@ -3,7 +3,7 @@ Made for OHS 2022. Not exhaustive. Suggestions welcome!
 
 Questions to answer:
 * Why am I building a new thing?
-    * To solve a need: Is there an existing project that does what I want / care about, rather than manufacturing something new? Is there a low-tech solution?
+    * To solve a need: Is there an existing project that does what I want / care about, rather than manufacturing something new? Is there a low-tech solution, or something I can repurpose? (["The greenest phone is the one already in your pocket."](https://www.ifixit.com/Right-to-Repair/Manufacturing))
     * Learning / looking for inspiration: What can I build that will help fix things? ([See below!](https://github.com/alexglow/green-ee/wiki#invest-in-the-future-project-inspiration))
 - What sustainable materials, processes, power sources, and so forth can I use in my project?
 - If I'm running a hardware business, how do I run that sustainably – from the website to the packaging and shipping?
@@ -12,8 +12,10 @@ Questions to answer:
 ## Building and shipping hardware
 
 ### Design
+
 #### Materials
 * [Can a smartphone be sustainably manufactured?](https://www.cyrclephone.com/blog/can-a-smartphone-be-sustainably-manufactured) – Christina Cyr / Cyrcle Phone
+* [Jiva Materials](https://www.jivamaterials.com/): Fully recyclable/biodegradable PCB substrate
 * [Sustainable materials for design](https://www.loomia.com/blog/sustainable-materials-for-design) – LOOMIA
 * [Fabrication (including 3D printing) with recycled plastic, cardboard, etc.](https://www.youtube.com/watch?v=SKfhnDZ3iBE&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=15) – Agustín Arroyo
 * [Precious Plastic](https://preciousplastic.com/): Guides, machines, and bazaar for recycled plastic
@@ -21,22 +23,32 @@ Questions to answer:
     * [Article from All3DP comparing various recycled filaments](https://all3dp.com/2/recycled-3d-printer-filament-brands-compared/)
     * [U-HIPS filament from Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics) – 100% recycled from post-consumer plastic cups and lids
     * [taulman3D Enviro 100% Recycled PETG Filament](https://taulman3d.com/enviropetg.html) – on recycled cardboard spools!
+
 #### Power systems
 * Solar power
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
     * [Alex Glow's Joule Thief PCB](https://www.hackster.io/glowascii/joule-thief-pcb-651d67)
 * Less-harmful battery types
-#### Repairability
+
+#### Repairability / Extending your product's lifespan
 * iFixit:
-    * [Laptop repairability scores](https://www.ifixit.com/laptop-repairability)
+    * [Consumer electronics repairability scores](https://www.ifixit.com/Right-to-Repair/Repairable-Products)
     * [How to design electronics for repair](https://www.ifixit.com/News/3950/what-tech-manufacturers-have-wrong-how-to-design-electronics-for-repair)
     * [Product design blog posts](https://www.ifixit.com/News/category/product-design)
+* Design for repair:
+    * Modularity
+    * Fasteners instead of glue
+    * Clear cases?
+    * Manual / public schematics
+
 ### Business
+
 #### Selling
 * [Made-to-order as a sustainable model for fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=4) – Kitty Yeung
 * [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
 * Seconds: Selling less-than-perfect items at a discount (rather than tossing them)
+
 #### Packaging + shipping
 * Matt Johnson ([Bare Conductive](https://www.bareconductive.com/)) on packaging postponement / "just in time" product bundle assembly
     * [Part 1](https://www.youtube.com/watch?v=yjLgxadVfFk&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=100): efficiency, usefulness, fewer SKUs
@@ -47,8 +59,17 @@ Questions to answer:
 * Recycle/biodegradable packing material
     * Paper: [HexcelPack](https://www.hexcelpack.com), [Geami](https://www.ranpak.com/solutions/wrapping), etc.
     * Biodegradable packing peanuts: [U-Haul](https://www.uhaul.com/MovingSupplies/Packing-Supplies/Biodegradable-Packing-Peanuts/?id=730), [Uline](https://www.uline.com/BL_2001/Biodegradable-Peanuts), etc.
-#### Afterparty: Extending your product's lifespan
-* Repairability
+
+#### Afterparty: Revivifying technology
+* With hardware:
+    * Joey Castillo's [Sensor Watch](https://www.crowdsupply.com/oddly-specific-objects/sensor-watch) – new life for the Casio F-91W!
+    * Zach's [Virtual Boy ribbon cable replacement](https://segasonicfan.wixsite.com/retro/virtual-ribbon)
+    * MNT Research: [New brains for classic Amigas](https://shop.mntmn.com/products/zz9000-for-amiga-preorder)
+* With software:
+    * [Rebble](https://rebble.io) – indie replacement for the retired Pebble Watch infrastructure
+* By repurposing:
+    * Alex Glow's [wearable PCBs](https://www.hackster.io/glowascii/ouija-esp8266-programmer-planchette-d2c033) – circuit boards that also work as attractive earrings or key fobs, if they become obsolete/nonfunctional (or if prototypes don't work)
+
 #### Logistics
 * Travel
     * Expense carbon offsets for your work travel!
