@@ -1,5 +1,5 @@
 Resources for building electronics in a sustainable, ethical, and thoughtful way.
-Made for OHS 2022. Not exhaustive. Suggestions welcome!
+Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 
 Questions to answer:
 * Why am I building a new thing?
@@ -26,6 +26,7 @@ Questions to answer:
 
 #### Power systems
 * Solar power
+    * [PiJuice](https://www.pishop.us/search.php?search_query=pijuice&section=product)
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
     * [Alex Glow's Joule Thief PCB](https://www.hackster.io/glowascii/joule-thief-pcb-651d67)
@@ -48,8 +49,8 @@ Questions to answer:
 
 #### Selling
 * [Made-to-order as a sustainable model for fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=4) – Kitty Yeung
-* [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
 * Seconds (see [Oskitone](https://www.instagram.com/p/CXegwO6v6Qh)): Selling less-than-perfect items at a discount
+* [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
 
 #### Packaging + shipping
 * Matt Johnson ([Bare Conductive](https://www.bareconductive.com/)) on packaging postponement / "just in time" product bundle assembly
