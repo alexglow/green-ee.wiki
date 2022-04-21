@@ -30,7 +30,9 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
     * [Alex Glow's Joule Thief PCB](https://www.hackster.io/glowascii/joule-thief-pcb-651d67)
-* Less-harmful battery types
+* Batteries
+    * [LiFePO4](https://en.wikipedia.org/wiki/Lithium_iron_phosphate_battery#Advantages_and_disadvantages): Less-harmful batteries, with fewer conflict minerals (as seen in the MNT Reform)
+    * [Replaceable batteries](https://www.ifixit.com/Right-to-Repair/Repairable-Products) extend the life of each product
 
 #### Repairability / Extending your product's lifespan
 * iFixit:
