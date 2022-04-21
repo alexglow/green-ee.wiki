@@ -49,7 +49,7 @@ Questions to answer:
 #### Selling
 * [Made-to-order as a sustainable model for fashion tech](https://www.youtube.com/watch?v=JzP0p8SdPTQ&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=4) – Kitty Yeung
 * [Stripe Climate](https://stripe.com/climate): Direct a fraction of your revenue toward carbon removal
-* Seconds: Selling less-than-perfect items at a discount (rather than tossing them)
+* Seconds (see [Oskitone](https://www.instagram.com/p/CXegwO6v6Qh)): Selling less-than-perfect items at a discount
 
 #### Packaging + shipping
 * Matt Johnson ([Bare Conductive](https://www.bareconductive.com/)) on packaging postponement / "just in time" product bundle assembly
