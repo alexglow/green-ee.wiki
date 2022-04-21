@@ -2,11 +2,11 @@ Resources for building electronics in a sustainable, ethical, and thoughtful way
 Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 
 **Questions to answer:**
+- [What impact can we actually have?](https://github.com/alexglow/green-ee/wiki/Responsibility)
 - [Why am I building a new thing?](https://github.com/alexglow/green-ee/wiki/Why-build%3F)
 - What sustainable materials, processes, power sources, and so forth can I use in my project?
 - If I'm running a hardware business, how do I run that sustainably – from the website to the packaging and shipping?
 - How can we employ Reduce, Reuse, Repair, Recycle ([and even Rot!](http://www.tri-citiesdisposal.com/the-five-rs)) to reduce waste and environmental damage?
-- What impact can we actually have? [[Responsibility]]
 
 ## Building and shipping hardware
 
