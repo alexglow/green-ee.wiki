@@ -40,10 +40,14 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * Design for repair:
     * Modularity
     * Fasteners instead of glue
+    * Commonly available parts
     * Clear cases?
-    * Manual / public schematics
+    * Manuals / public schematics
+        * [MNT Reform](https://mntre.com/reform2/handbook/schematics.html))
+        * [3DR tutorials](https://www.hackster.io/3dr)
 * Open source!
     * [Open Source Hardware Association (OSHWA) certification](https://certification.oshwa.org)
+    * "Open-ish" hardware
 
 ### Business
 
