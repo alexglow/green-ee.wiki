@@ -82,8 +82,8 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * Expense carbon offsets for your work travel!
     * Choose the most carbon-efficient options for your route ([carbon calculator](https://calculator.carbonfootprint.com/calculator.aspx?tab=3), [BetterWay visualization](http://better-way.herokuapp.com))
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
-* Solar-powered website?
-    * [Low Tech Magazine](https://solar.lowtechmagazine.com) – This site runs on a solar-powered server in Barcelona, and gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
+* More sustainable website options
+    * [Low Tech Magazine](https://solar.lowtechmagazine.com) – This site runs on a solar-powered server in Barcelona! It gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
         * [Solar Web Design](https://github.com/lowtechmag/solar/wiki/Solar-Web-Design)
         * [How sustainable is a solar powered website?](https://solar.lowtechmagazine.com/2020/01/how-sustainable-is-a-solar-powered-website.html)
     * [Branch Magazine](https://branch.climateaction.tech): "This site [changes its design](https://branch.climateaction.tech/issues/issue-1/designing-branch-sustainable-interaction-design-principles) based on the quantity of fossil fuels on the grid to stay inside a carbon budget at all times."
