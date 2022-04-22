@@ -84,6 +84,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * Travel
     * Expense carbon offsets for your work travel!
     * Choose the most carbon-efficient options for your route ([carbon calculator](https://calculator.carbonfootprint.com/calculator.aspx?tab=3), [BetterWay visualization](http://better-way.herokuapp.com))
+    * Virtual events, telepresence, and remote work where possible
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
 * More sustainable website options
     * [Low Tech Magazine](https://solar.lowtechmagazine.com) – This site runs on a solar-powered server in Barcelona! It gives info on sustainable power systems (including solar and bike power, traditional heating, sustainable waste systems, etc.)
@@ -95,7 +96,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 ## Invest in the Future: Project inspiration
 What problems _do_ have technological solutions? Some ideas to get the creativity flowing...
 * Agriculture: vertical farming, seaweed, hemp, edible insects, and other sustainable options for materials and food
-* Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
+    * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
     * Humanitarian: Disaster relief, search and rescue, [medical/PPE delivery](https://flyzipline.com), communication
     * Renewable energy inspection, cleaning, and maintenance
@@ -120,8 +121,10 @@ What problems _do_ have technological solutions? Some ideas to get the creativit
     * [Seismic activity](https://shop.raspberryshake.org)
     * [Water quality](https://cleanwaterai.com)
     * [AudioMoth](https://www.openacousticdevices.info) for wildlife monitoring
-    * [SlothBot](https://www.futurity.org/slothbot-conservation-robot-2388952)!
-* Low-impact, low-cost medical devices (e.g., [Spectra / OpenEIT](https://openeit.github.io/docs/html/index.html) for imaging)
+    * [SlothBot](https://www.futurity.org/slothbot-conservation-robot-2388952)! Environmental sensing, at a slow pace, within a specified area
+* Low-impact, low-cost scientific devices (e.g., [Spectra / OpenEIT](https://openeit.github.io/docs/html/index.html) for imaging)
+* Waste reduction
+* Telepresence
 
 ## Hardware Platforms
 Existing resources for developing/deploying your own sustainability-focused hardware:
@@ -129,11 +132,12 @@ Existing resources for developing/deploying your own sustainability-focused hard
 * [Microsoft Project 15](https://microsoft.github.io/project15): Open platform for conservation and ecological sustainability solutions
 
 ## Resources
-* [ClimateAction.tech](http://ClimateAction.tech) – Focusing on:
+* [ClimateAction.tech](http://ClimateAction.tech) – Community focusing on:
     * Business culture & behavior change
     * Green software engineering
     * Sustainable product design (!!)
     * Low-carbon infrastructure
+    * Also, CAT's _Branch_ Magazine: [Design options for sustainable hardware and software](https://branch.climateaction.tech/issues/issue-2/design-options-for-sustainable-hardware-and-software)
 * [Project Drawdown](https://www.drawdown.org/solutions): Thoroughly researched and ranked solutions for the climate crisis, from technology ([building automation systems](https://www.drawdown.org/solutions/building-automation-systems)) to culture ([carpooling](https://www.drawdown.org/solutions/carpooling)). Filter by "electricity" for those most relevant to our niche.
 * [UN Sustainable Development Goals](https://www.undp.org/sustainable-development-goals)
 * [ROHS certification](https://www.rohsguide.com/rohs-faq.htm): Restriction of Hazardous Substances
