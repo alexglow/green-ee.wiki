@@ -147,4 +147,5 @@ Existing resources for developing/deploying your own sustainability-focused hard
 * [UN Sustainable Development Goals](https://www.undp.org/sustainable-development-goals)
 * [ROHS certification](https://www.rohsguide.com/rohs-faq.htm): Restriction of Hazardous Substances
 * Some info on [Germany's environmental policies](https://earth911.com/business-policy/recycling-in-germany) putting the onus on companies to provide recycling for their products and packaging
+* [Fairphone](https://www.fairphone.com/en/impact): Notes on product longevity, circularity, fair materials, and good working conditions
 * [[UL whitepaper]]: [Verifying Environmental Sustainability in the Electronics Marketplace](https://www.ul.com/insights/verifying-environmental-sustainability-electronics-marketplace)
