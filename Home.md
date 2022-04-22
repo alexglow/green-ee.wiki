@@ -134,7 +134,7 @@ Existing resources for developing/deploying your own sustainability-focused hard
     * Green software engineering
     * Sustainable product design (!!)
     * Low-carbon infrastructure
-* Project Drawdown
+* [Project Drawdown](https://www.drawdown.org/solutions): Thoroughly researched and ranked solutions for the climate crisis, from technology (building automation systems) to culture (carpooling).
 * [UN Sustainable Development Goals](https://www.undp.org/sustainable-development-goals)
 * [ROHS certification](https://www.rohsguide.com/rohs-faq.htm): Restriction of Hazardous Substances
 * UL whitepaper: [Verifying Environmental Sustainability in the Electronics Marketplace](https://www.ul.com/insights/verifying-environmental-sustainability-electronics-marketplace)
