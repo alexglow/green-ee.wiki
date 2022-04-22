@@ -130,9 +130,14 @@ What problems _do_ have technological solutions? Some ideas to get the creativit
     * [AudioMoth](https://www.openacousticdevices.info) for wildlife monitoring
     * [SlothBot](https://www.futurity.org/slothbot-conservation-robot-2388952)! Environmental sensing, at a slow pace, within a specified area
 * Low-impact, low-cost scientific devices (e.g., [Spectra / OpenEIT](https://openeit.github.io/docs/html/index.html) for imaging)
-* Waste reduction
+* Waste reduction or reclamation
+    * One of many technologies where microbes are being used!
+    * [Horge.eu](https://www.horge.eu/en): Waste to gas
 * Telepresence
 * More recyclable and biodegradable – even [edible?](https://www.hackster.io/glowascii/synthenada-empanada-synthesizer-3b1335) – technologies ;)
+* Microbial technology
+    * Microbes for breaking down plastics in the environment
+    * [Microbial nitrogen](https://www.pivotbio.com) for agriculture
 
 ## Hardware Platforms
 Existing resources for developing/deploying your own sustainability-focused hardware:
