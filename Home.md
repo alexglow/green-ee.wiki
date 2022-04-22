@@ -45,7 +45,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * Commonly available parts
     * Clear cases?
     * Manuals / public schematics
-        * [MNT Reform](https://mntre.com/reform2/handbook/schematics.html))
+        * [MNT Reform](https://mntre.com/reform2/handbook/schematics.html)
         * [3DR tutorials](https://www.hackster.io/3dr)
 * Open source!
     * [Open Source Hardware Association (OSHWA) certification](https://certification.oshwa.org)
