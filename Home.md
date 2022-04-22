@@ -82,6 +82,8 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * Recycle/biodegradable packing material
     * Paper: [HexcelPack](https://www.hexcelpack.com), [Geami](https://www.ranpak.com/solutions/wrapping), etc.
     * Biodegradable packing peanuts: [U-Haul](https://www.uhaul.com/MovingSupplies/Packing-Supplies/Biodegradable-Packing-Peanuts/?id=730), [Uline](https://www.uline.com/BL_2001/Biodegradable-Peanuts), etc.
+    * [Compostable small plastic bags](https://www.clearbags.com/4-1-2-x-5-9-16-flap-premium-eco-clear-bags-100-pieces-gc54s.html) of various sizes!
+    * Kraft paper packing tape or tape-less packaging
 
 #### Logistics
 * Travel
