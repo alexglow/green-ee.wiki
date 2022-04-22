@@ -143,9 +143,9 @@ Existing resources for developing/deploying your own sustainability-focused hard
     * Sustainable product design (!!)
     * Low-carbon infrastructure
     * Also, CAT's _Branch_ Magazine: [Design options for sustainable hardware and software](https://branch.climateaction.tech/issues/issue-2/design-options-for-sustainable-hardware-and-software)
+* [Fairphone](https://www.fairphone.com/en/impact): Notes on product longevity, circularity, fair materials, and good working conditions
 * [Project Drawdown](https://www.drawdown.org/solutions): Thoroughly researched and ranked solutions for the climate crisis, from technology ([building automation systems](https://www.drawdown.org/solutions/building-automation-systems)) to culture ([carpooling](https://www.drawdown.org/solutions/carpooling)). Filter by "electricity" for those most relevant to our niche.
 * [UN Sustainable Development Goals](https://www.undp.org/sustainable-development-goals)
 * [ROHS certification](https://www.rohsguide.com/rohs-faq.htm): Restriction of Hazardous Substances
 * Some info on [Germany's environmental policies](https://earth911.com/business-policy/recycling-in-germany) putting the onus on companies to provide recycling for their products and packaging
-* [Fairphone](https://www.fairphone.com/en/impact): Notes on product longevity, circularity, fair materials, and good working conditions
 * [[UL whitepaper]]: [Verifying Environmental Sustainability in the Electronics Marketplace](https://www.ul.com/insights/verifying-environmental-sustainability-electronics-marketplace)
