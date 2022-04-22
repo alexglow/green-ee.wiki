@@ -70,14 +70,18 @@ Everything designed for repair is also designed for learning!
 * Reclamation
     * Provide e-waste/recycling services when customers ship their items back
 
-#### Bonus: Open manufacturing options
-Open manufacturing techniques are more accessible and repairable!
-* Pick'n'place assembly
-    * [OpenPNP](https://openpnp.org)
-    * [LumenPNP](https://opulo.io)
+#### Bonus: Open design & manufacturing options
+Better access, more repairability ✨
+* PCB design
+    * [KiCad](https://www.kicad.org)
+* 3D modeling
+    * [OpenSCAD](https://openscad.org)
 * 3D printers
     * [Lulzbot](https://ohai.lulzbot.com) – repair service, lots of tutorials, 3D-printable replacement parts!
     * [Prusa](https://github.com/prusa3d)
+* Pick'n'place assembly
+    * [OpenPNP](https://openpnp.org)
+    * [LumenPNP](https://opulo.io)
 
 ### Business
 
