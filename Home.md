@@ -39,10 +39,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * [Energy Upgrade California](https://energyupgradeca.org/time-of-use): "From 4 to 9PM, energy demand is high, and less wind and solar power is available. By using less electricity during these hours, you can ensure that your energy is coming from cleaner sources." Can you design or program your product to optimize energy usage around specific times of day / local sustainable energy sources?
 
 #### Repairability / Extending your product's lifespan
-* iFixit:
-    * [Consumer electronics repairability scores](https://www.ifixit.com/Right-to-Repair/Repairable-Products)
-    * [How to design electronics for repair](https://www.ifixit.com/News/3950/what-tech-manufacturers-have-wrong-how-to-design-electronics-for-repair)
-    * [Product design blog posts](https://www.ifixit.com/News/category/product-design)
+Everything designed for repair is also designed for learning!
 * Design for repair:
     * Modularity
     * Fasteners instead of glue
@@ -51,9 +48,12 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * Manuals / public schematics
         * [MNT Reform](https://mntre.com/reform2/handbook/schematics.html)
         * [3DR tutorials](https://www.hackster.io/3dr)
+* iFixit:
+    * [Consumer electronics repairability scores](https://www.ifixit.com/Right-to-Repair/Repairable-Products)
+    * [How to design electronics for repair](https://www.ifixit.com/News/3950/what-tech-manufacturers-have-wrong-how-to-design-electronics-for-repair)
+    * [Product design blog posts](https://www.ifixit.com/News/category/product-design)
 * Open source!
     * [Open Source Hardware Association (OSHWA) certification](https://certification.oshwa.org)
-* Fixit Clinics / Repair Cafés: local meetups where people are invited to bring broken appliances, and volunteers will help fix them
 * Even large tech corporations ([Apple](https://www.apple.com/newsroom/2021/11/apple-announces-self-service-repair), [Samsung](https://news.samsung.com/us/samsung-self-repair-program-ifixit-customer-first-care-experience) with iFixit) are now providing repair parts & know-how to consumers!
 
 #### Afterparty: Revivifying technology
@@ -88,8 +88,8 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 
 #### Logistics
 * Travel
-    * Expense carbon offsets for your work travel!
-    * Choose the most carbon-efficient options for your route ([carbon calculator](https://calculator.carbonfootprint.com/calculator.aspx?tab=3), [BetterWay visualization](http://better-way.herokuapp.com))
+    * Expense carbon offsets for your work travel! (Look into local options first)
+    * Choose the most carbon-efficient options for your route ([carbon calculator](https://calculator.carbonfootprint.com/calculator.aspx?tab=3), [BetterWay visualization](http://better-way.herokuapp.com)). Sometimes there's a train! Sometimes flying is actually better than driving alone.
     * Virtual events, telepresence, and remote work where possible
 * [Solar-powered office?](https://www.youtube.com/watch?v=uobUwjCLfok) – Highly-rated solar power tutorial
 * More sustainable website options
@@ -98,6 +98,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
         * [How sustainable is a solar powered website?](https://solar.lowtechmagazine.com/2020/01/how-sustainable-is-a-solar-powered-website.html)
     * [Branch Magazine](https://branch.climateaction.tech): "This site [changes its design](https://branch.climateaction.tech/issues/issue-1/designing-branch-sustainable-interaction-design-principles) based on the quantity of fossil fuels on the grid to stay inside a carbon budget at all times."
 * Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
+* Team building? Look up local Fixit Clinics / Repair Cafés: meetups where people are invited to bring broken appliances, and volunteers will help fix them
 
 ## Build for the Future: Project inspiration
 What problems _do_ have technological solutions? Some ideas to get the creativity flowing...
