@@ -124,7 +124,9 @@ What problems _do_ have technological solutions? Some ideas to get the creativit
     * Air duct inspection
     * [Aerial methane leak detection](https://kairosaerospace.com/methane-detection)
     * [Seed dispersal for wildfire recovery](https://droneseed.com)
-* [Projection Rebellion](https://www.instagram.com/projectionrebellion): Using projectors as non-destructive "digital graffiti" to spread information and awareness
+* Projectors / non-destructive "light graffiti" to spread information and awareness
+    * [Handheld Light Graffiti Projector](https://github.com/DisruptivelyUseful/handheld-light-graffiti): tutorial by Claire Cassidy
+    * [Projection Rebellion](https://www.instagram.com/projectionrebellion)
 * Political action:
     * Helping people vote (voter education, organizing rides, streamlining the ID application process, ...)
     * Raising awareness and pressuring lawmakers on important legislation
