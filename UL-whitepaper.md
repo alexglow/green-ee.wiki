@@ -14,4 +14,4 @@ Also according to this paper, here are some ways that you can check on the susta
 - Environmental Claims Validation
 - and more! Do read the whitepaper, as it goes into more detail about other options as well (under this catch-all subheading).
 
-UL does provide services to help businesses attain sustainability goals, some of which are listed [HERE](https://www.ul.com/services/solutions/sustainability-and-environment-solutions).
+UL does provide services to help businesses attain sustainability goals, some of which are listed [HERE](https://www.ul.com/services/solutions/sustainability-and-environment-solutions). Their website provides lots of useful, succinct information, including concrete goals.
