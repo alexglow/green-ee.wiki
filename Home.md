@@ -91,7 +91,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
 
 ## Invest in the Future: Project inspiration
-Where can we help out with technology? Some ideas to get the creativity flowing.
+What problems _do_ have technological solutions? Some ideas to get the creativity flowing...
 * Agriculture: vertical farming, seaweed, hemp, edible insects, and other sustainable options for materials and food
 * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
 * Drones for good: [Jinger Zeng on positive applications for UAV technology](https://www.youtube.com/watch?v=_UqYqh233cw&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=3&t=818s)
@@ -121,7 +121,7 @@ Where can we help out with technology? Some ideas to get the creativity flowing.
 * Low-impact, low-cost medical devices (e.g., [Spectra / OpenEIT](https://openeit.github.io/docs/html/index.html) for imaging)
 
 ## Hardware Platforms
-Existing resources for developing/deploying your own sustainability-focused hardware
+Existing resources for developing/deploying your own sustainability-focused hardware:
 * [FieldKit](http://conservify.org/core-projects/fieldkit): Open source hardware AND software tools for field research / citizen science and sharing data
 * [Microsoft Project 15](https://microsoft.github.io/project15): Open platform for conservation and ecological sustainability solutions
 
