@@ -27,7 +27,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
         * Also: [knowledge base](https://re3d.zendesk.com/hc/en-us/categories/360001620911-MATERIALS) with lots of info about 3D printing with reclaimed plastics, materials testing procedures, etc.
 * [Use cardboard to prototype](https://www.hackster.io/glowascii/f3nr1r-fennec-companion-ai-robot-prototype-d71dca) (a little obvious, but hey!)
 
-#### Power
+#### Power considerations
 * Solar power
     * [PiJuice](https://www.pishop.us/search.php?search_query=pijuice&section=product)
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
@@ -69,6 +69,15 @@ Everything designed for repair is also designed for learning!
     * [Wearable PCBs](https://www.hackster.io/glowascii/ouija-esp8266-programmer-planchette-d2c033) – circuit boards that also work as attractive earrings / key fobs / art objects, if they become obsolete/nonfunctional (or if prototypes don't work)
 * Reclamation
     * Provide e-waste/recycling services when customers ship their items back
+
+#### Bonus: Open manufacturing options
+Open manufacturing techniques are more accessible and repairable!
+* Pick'n'place assembly
+    * [OpenPNP](https://openpnp.org)
+    * [LumenPNP](https://opulo.io)
+* 3D printers
+    * [Lulzbot](https://ohai.lulzbot.com) – repair service, lots of tutorials, 3D-printable replacement parts!
+    * [Prusa](https://github.com/prusa3d)
 
 ### Business
 
