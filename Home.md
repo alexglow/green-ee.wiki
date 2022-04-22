@@ -82,6 +82,7 @@ Better access, more repairability ✨
 * Pick'n'place assembly
     * [OpenPNP](https://openpnp.org)
     * [LumenPNP](https://opulo.io)
+* To be added: Leon Anavi's talk on this subject from Open Hardware Summit '22
 
 ### Business
 
