@@ -77,7 +77,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * With software:
     * [Rebble](https://rebble.io) – indie replacement for the retired Pebble Watch infrastructure
 * By repurposing:
-    * Alex Glow's [wearable PCBs](https://www.hackster.io/glowascii/ouija-esp8266-programmer-planchette-d2c033) – circuit boards that also work as attractive earrings or key fobs, if they become obsolete/nonfunctional (or if prototypes don't work)
+    * [Wearable PCBs](https://www.hackster.io/glowascii/ouija-esp8266-programmer-planchette-d2c033) – circuit boards that also work as attractive earrings or key fobs, if they become obsolete/nonfunctional (or if prototypes don't work)
 
 #### Logistics
 * Travel
