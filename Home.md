@@ -65,6 +65,8 @@ Everything designed for repair is also designed for learning!
     * [Rebble](https://rebble.io) – indie replacement for the retired Pebble Watch infrastructure
 * By repurposing:
     * [Wearable PCBs](https://www.hackster.io/glowascii/ouija-esp8266-programmer-planchette-d2c033) – circuit boards that also work as attractive earrings / key fobs / art objects, if they become obsolete/nonfunctional (or if prototypes don't work)
+* Reclamation
+    * Provide e-waste/recycling services when customers ship their items back
 
 ### Business
 
