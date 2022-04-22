@@ -51,6 +51,16 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * [Open Source Hardware Association (OSHWA) certification](https://certification.oshwa.org)
     * "Open-ish" hardware
 
+#### Afterparty: Revivifying technology
+* With hardware:
+    * Joey Castillo's [Sensor Watch](https://www.crowdsupply.com/oddly-specific-objects/sensor-watch) – new life for the Casio F-91W!
+    * Zach's [Virtual Boy ribbon cable replacement](https://segasonicfan.wixsite.com/retro/virtual-ribbon)
+    * MNT Research: [New brains for classic Amigas](https://shop.mntmn.com/products/zz9000-for-amiga-preorder)
+* With software:
+    * [Rebble](https://rebble.io) – indie replacement for the retired Pebble Watch infrastructure
+* By repurposing:
+    * [Wearable PCBs](https://www.hackster.io/glowascii/ouija-esp8266-programmer-planchette-d2c033) – circuit boards that also work as attractive earrings / key fobs / art objects, if they become obsolete/nonfunctional (or if prototypes don't work)
+
 ### Business
 
 #### Selling
@@ -68,16 +78,6 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * Recycle/biodegradable packing material
     * Paper: [HexcelPack](https://www.hexcelpack.com), [Geami](https://www.ranpak.com/solutions/wrapping), etc.
     * Biodegradable packing peanuts: [U-Haul](https://www.uhaul.com/MovingSupplies/Packing-Supplies/Biodegradable-Packing-Peanuts/?id=730), [Uline](https://www.uline.com/BL_2001/Biodegradable-Peanuts), etc.
-
-#### Afterparty: Revivifying technology
-* With hardware:
-    * Joey Castillo's [Sensor Watch](https://www.crowdsupply.com/oddly-specific-objects/sensor-watch) – new life for the Casio F-91W!
-    * Zach's [Virtual Boy ribbon cable replacement](https://segasonicfan.wixsite.com/retro/virtual-ribbon)
-    * MNT Research: [New brains for classic Amigas](https://shop.mntmn.com/products/zz9000-for-amiga-preorder)
-* With software:
-    * [Rebble](https://rebble.io) – indie replacement for the retired Pebble Watch infrastructure
-* By repurposing:
-    * [Wearable PCBs](https://www.hackster.io/glowascii/ouija-esp8266-programmer-planchette-d2c033) – circuit boards that also work as attractive earrings / key fobs / art objects, if they become obsolete/nonfunctional (or if prototypes don't work)
 
 #### Logistics
 * Travel
