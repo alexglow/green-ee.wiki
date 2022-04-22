@@ -33,6 +33,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * Batteries
     * [LiFePO4](https://en.wikipedia.org/wiki/Lithium_iron_phosphate_battery#Advantages_and_disadvantages): Less-harmful batteries, with fewer conflict minerals (as seen in the MNT Reform)
     * [Replaceable batteries](https://www.ifixit.com/Right-to-Repair/Repairable-Products) extend the life of each product
+    * Lithium battery recycling is becoming an option – good to look into if you plan on using this type of batteries
 * Time on grid
     * [Energy Upgrade California](https://energyupgradeca.org/time-of-use): "From 4 to 9PM, energy demand is high, and less wind and solar power is available. By using less electricity during these hours, you can ensure that your energy is coming from cleaner sources." Can you design or program your product to optimize energy usage around specific times of day / local sustainable energy sources?
 
@@ -144,3 +145,4 @@ Existing resources for developing/deploying your own sustainability-focused hard
 * [UN Sustainable Development Goals](https://www.undp.org/sustainable-development-goals)
 * [ROHS certification](https://www.rohsguide.com/rohs-faq.htm): Restriction of Hazardous Substances
 * UL whitepaper: [Verifying Environmental Sustainability in the Electronics Marketplace](https://www.ul.com/insights/verifying-environmental-sustainability-electronics-marketplace)
+* Some info on [Germany's environmental policies](https://earth911.com/business-policy/recycling-in-germany) putting the onus on companies to provide recycling for their products and packaging
