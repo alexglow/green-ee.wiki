@@ -128,7 +128,7 @@ What problems _do_ have technological solutions? Some ideas to get the creativit
 * Low-impact, low-cost scientific devices (e.g., [Spectra / OpenEIT](https://openeit.github.io/docs/html/index.html) for imaging)
 * Waste reduction
 * Telepresence
-* More recyclable and biodegradable – even [edible?](https://www.hackster.io/glowascii/synthenada-empanada-synthesizer-3b1335) – technologies
+* More recyclable and biodegradable – even [edible?](https://www.hackster.io/glowascii/synthenada-empanada-synthesizer-3b1335) – technologies ;)
 
 ## Hardware Platforms
 Existing resources for developing/deploying your own sustainability-focused hardware:
