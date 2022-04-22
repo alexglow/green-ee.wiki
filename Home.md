@@ -93,7 +93,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * [Branch Magazine](https://branch.climateaction.tech): "This site [changes its design](https://branch.climateaction.tech/issues/issue-1/designing-branch-sustainable-interaction-design-principles) based on the quantity of fossil fuels on the grid to stay inside a carbon budget at all times."
 * Sustainable snacks! Try fueling your work with cricket protein bars, like [EXO](https://exoprotein.com/collections/all-products) or [BugOut](https://bugout.bar/products/cricket-protein-bar-box-of-12-chocolate-brownie)
 
-## Invest in the Future: Project inspiration
+## Build for the Future: Project inspiration
 What problems _do_ have technological solutions? Some ideas to get the creativity flowing...
 * Agriculture: vertical farming, seaweed, hemp, edible insects, and other sustainable options for materials and food
     * Composting: [Compost Professor](https://www.hackster.io/darian-johnson) and other projects by Darian Johnson
