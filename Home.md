@@ -144,5 +144,5 @@ Existing resources for developing/deploying your own sustainability-focused hard
 * [Project Drawdown](https://www.drawdown.org/solutions): Thoroughly researched and ranked solutions for the climate crisis, from technology ([building automation systems](https://www.drawdown.org/solutions/building-automation-systems)) to culture ([carpooling](https://www.drawdown.org/solutions/carpooling)). Filter by "electricity" for those most relevant to our niche.
 * [UN Sustainable Development Goals](https://www.undp.org/sustainable-development-goals)
 * [ROHS certification](https://www.rohsguide.com/rohs-faq.htm): Restriction of Hazardous Substances
-* UL whitepaper: [Verifying Environmental Sustainability in the Electronics Marketplace](https://www.ul.com/insights/verifying-environmental-sustainability-electronics-marketplace)
 * Some info on [Germany's environmental policies](https://earth911.com/business-policy/recycling-in-germany) putting the onus on companies to provide recycling for their products and packaging
+* [[UL whitepaper]]: [Verifying Environmental Sustainability in the Electronics Marketplace](https://www.ul.com/insights/verifying-environmental-sustainability-electronics-marketplace)
