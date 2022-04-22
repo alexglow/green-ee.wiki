@@ -24,7 +24,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * [U-HIPS filament from Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics) – 100% recycled from post-consumer plastic cups and lids
     * [taulman3D Enviro 100% Recycled PETG Filament](https://taulman3d.com/enviropetg.html) – on recycled cardboard spools!
 
-#### Power systems
+#### Power
 * Solar power
     * [PiJuice](https://www.pishop.us/search.php?search_query=pijuice&section=product)
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
@@ -33,6 +33,8 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * Batteries
     * [LiFePO4](https://en.wikipedia.org/wiki/Lithium_iron_phosphate_battery#Advantages_and_disadvantages): Less-harmful batteries, with fewer conflict minerals (as seen in the MNT Reform)
     * [Replaceable batteries](https://www.ifixit.com/Right-to-Repair/Repairable-Products) extend the life of each product
+* Time on grid
+    * [Energy Upgrade California](https://energyupgradeca.org/time-of-use): "From 4 to 9PM, energy demand is high, and less wind and solar power is available. By using less electricity during these hours, you can ensure that your energy is coming from cleaner sources." Can you design or program your product to optimize energy usage around specific times of day / local sustainable energy sources?
 
 #### Repairability / Extending your product's lifespan
 * iFixit:
