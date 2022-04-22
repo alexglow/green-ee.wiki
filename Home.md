@@ -150,9 +150,11 @@ What problems _do_ have technological solutions? Some ideas to get the creativit
     * [Horge.eu](https://www.horge.eu/en): Waste to gas
 * Telepresence
 * More recyclable and biodegradable – even [edible?](https://www.hackster.io/glowascii/synthenada-empanada-synthesizer-3b1335) – technologies ;)
-* Microbial technology
-    * Microbes for breaking down plastics in the environment
+* Microbial technology and mycelia (fungi): Collaboration with other species is an incredible way to produce some magical results!
+    * [Microbes for breaking down plastics in the environment](https://journals.asm.org/doi/10.1128/mBio.02155-21) – "we compiled a catalogue of over 30,000 nonredundant enzyme homologues with the potential to degrade 10 different plastic types."
+    * [Pleurotus fungus](https://www.youtube.com/watch?v=JJfDaIVl-tE) can digest crude oil, cigarette butts, glyphosate herbicide, and more!
     * [Microbial nitrogen](https://www.pivotbio.com) for agriculture
+    * [Microbes producing fuel!](https://www.nsf.gov/discoveries/disc_summ.jsp?cntn_id=115514&org=NSF)
 
 ## Hardware Platforms
 Existing resources for developing/deploying your own sustainability-focused hardware:
