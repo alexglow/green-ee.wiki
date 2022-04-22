@@ -133,6 +133,7 @@ What problems _do_ have technological solutions? Some ideas to get the creativit
 Existing resources for developing/deploying your own sustainability-focused hardware:
 * [FieldKit](http://conservify.org/core-projects/fieldkit): Open source hardware AND software tools for field research / citizen science and sharing data
 * [Microsoft Project 15](https://microsoft.github.io/project15): Open platform for conservation and ecological sustainability solutions
+* [ROS](https://www.ros.org) – Robot Operating System – not sustainability-focused, but an open and adaptable set of resources for robotics.
 
 ## Resources
 * [ClimateAction.tech](http://ClimateAction.tech) – Community focusing on:
