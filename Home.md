@@ -120,6 +120,7 @@ What problems _do_ have technological solutions? Some ideas to get the creativit
     * [Seismic activity](https://shop.raspberryshake.org)
     * [Water quality](https://cleanwaterai.com)
     * [AudioMoth](https://www.openacousticdevices.info) for wildlife monitoring
+    * [SlothBot](https://www.futurity.org/slothbot-conservation-robot-2388952)!
 * Low-impact, low-cost medical devices (e.g., [Spectra / OpenEIT](https://openeit.github.io/docs/html/index.html) for imaging)
 
 ## Hardware Platforms
