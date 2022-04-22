@@ -18,7 +18,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * [Jiva Materials](https://www.jivamaterials.com/): Fully recyclable and biodegradable PCB substrate!
 * [Sustainable materials for design](https://www.loomia.com/blog/sustainable-materials-for-design) – from [LOOMIA](https://www.loomia.com/) Soft Circuit Systems
 * [Fabrication with recycled plastic, cardboard, and more](https://www.youtube.com/watch?v=SKfhnDZ3iBE&list=PLsRBa4uXjihZwcYrwwuPhsYxWtFwMBqDF&index=15): Agustín Arroyo talks about 3D-printing molds to recycle cardboard into desk objects, packaging, etc. – and using DIY recycled plastics for 3D printing / vacuum forming!
-* [Precious Plastic](https://preciousplastic.com/): Guides, machines, and bazaar for recycled plastic
+* [Precious Plastic](https://preciousplastic.com/): Highly developed guides, machines, and bazaar for recycled plastic
 * 3D printing filament:
     * [Article from All3DP comparing various recycled filaments](https://all3dp.com/2/recycled-3d-printer-filament-brands-compared/)
     * [U-HIPS filament from Closed Loop Plastics on MatterHackers](https://www.matterhackers.com/store/c/closed-loop-plastics) – 100% recycled from post-consumer plastic cups and lids
