@@ -51,6 +51,8 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
         * [3DR tutorials](https://www.hackster.io/3dr)
 * Open source!
     * [Open Source Hardware Association (OSHWA) certification](https://certification.oshwa.org)
+* Fixit Clinics / Repair Cafés: local meetups where people are invited to bring broken appliances, and volunteers will help fix them
+* Even [large tech corporations ([Apple](https://www.apple.com/newsroom/2021/11/apple-announces-self-service-repair), [Samsung](https://news.samsung.com/us/samsung-self-repair-program-ifixit-customer-first-care-experience)) are now providing repair parts & know-how to consumers!
 
 #### Afterparty: Revivifying technology
 * With hardware:
