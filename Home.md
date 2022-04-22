@@ -49,7 +49,6 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
         * [3DR tutorials](https://www.hackster.io/3dr)
 * Open source!
     * [Open Source Hardware Association (OSHWA) certification](https://certification.oshwa.org)
-    * "Open-ish" hardware
 
 #### Afterparty: Revivifying technology
 * With hardware:
