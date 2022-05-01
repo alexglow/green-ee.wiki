@@ -26,6 +26,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
     * [Re:3D's GIGABOT X](https://re3d.org/gigabot) can print with flakes or pellets of shredded plastic waste! No need to even process it into filament, store it on spools, etc.
         * Also: [knowledge base](https://re3d.zendesk.com/hc/en-us/categories/360001620911-MATERIALS) with lots of info about 3D printing with reclaimed plastics, materials testing procedures, etc.
 * [Use cardboard to prototype](https://www.hackster.io/glowascii/f3nr1r-fennec-companion-ai-robot-prototype-d71dca) (a little obvious, but hey!)
+* [Inventory of Carbon & Energy Database](https://circularecology.com/embodied-carbon-footprint-database.html): a free online resource with information about the embodied carbon of more than 200 materials.
 
 #### Power considerations
 * Solar power
@@ -103,6 +104,7 @@ Better access, more repairability ✨
     * Biodegradable packing peanuts: [U-Haul](https://www.uhaul.com/MovingSupplies/Packing-Supplies/Biodegradable-Packing-Peanuts/?id=730), [Uline](https://www.uline.com/BL_2001/Biodegradable-Peanuts), etc.
     * [Compostable small plastic bags](https://www.clearbags.com/4-1-2-x-5-9-16-flap-premium-eco-clear-bags-100-pieces-gc54s.html) of various sizes!
     * Kraft paper packing tape or tape-less packaging
+* Comprehensive system: [LimeLoop](https://thelimeloop.com) – "combines reusable packaging and smart technology... using fewer resources and keeping packaging out of the landfill." Women-owned.
 
 #### Logistics
 * Travel
