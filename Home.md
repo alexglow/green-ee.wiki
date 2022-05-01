@@ -27,6 +27,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
         * Also: [knowledge base](https://re3d.zendesk.com/hc/en-us/categories/360001620911-MATERIALS) with lots of info about 3D printing with reclaimed plastics, materials testing procedures, etc.
 * [Use cardboard to prototype](https://www.hackster.io/glowascii/f3nr1r-fennec-companion-ai-robot-prototype-d71dca) (a little obvious, but hey!)
 * [Inventory of Carbon & Energy Database](https://circularecology.com/embodied-carbon-footprint-database.html): a free online resource with information about the embodied carbon of more than 200 materials.
+* Tips on [lead-free solder](https://hackaday.com/2020/01/28/lead-free-solder-alloys-their-properties-and-best-types-for-daily-use)
 
 #### Power considerations
 * Solar power
