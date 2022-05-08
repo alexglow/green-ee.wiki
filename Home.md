@@ -163,6 +163,8 @@ What problems _do_ have technological solutions? Some ideas to get the creativit
     * [Pleurotus fungus](https://www.youtube.com/watch?v=JJfDaIVl-tE) can digest crude oil, cigarette butts, glyphosate herbicide, and more!
     * [Microbial nitrogen](https://www.pivotbio.com) for agriculture
     * [Microbes producing fuel!](https://www.nsf.gov/discoveries/disc_summ.jsp?cntn_id=115514&org=NSF)
+* Alternative electronics manufacturing (so meta! :) )
+    * [Chitin-based PCB substrate (theoretical)](https://youtu.be/XIlbsm7Lwlw)
 
 ## Hardware Platforms
 Existing resources for developing/deploying your own sustainability-focused hardware:
