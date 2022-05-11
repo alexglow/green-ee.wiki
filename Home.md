@@ -33,6 +33,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 * Solar power
     * [PiJuice](https://www.pishop.us/search.php?search_query=pijuice&section=product)
     * [Becky Stern's free solar class](https://www.instructables.com/Solar-Class)
+    * [Pummers](http://solarbotics.net/library/circuits/bot_pummer.html) and [solar engines](http://solarbotics.net/library/circuits/se.html) at [Solarbotics](http://solarbotics.net) – see [Mohit Bhoite](https://www.bhoite.com/sculptures/quad-satellite/)'s beautiful examples!
 * Joule Thief: Power some projects from a single, "dead" AA/AAA battery
     * [Alex Glow's Joule Thief PCB](https://www.hackster.io/glowascii/joule-thief-pcb-651d67)
 * Batteries
